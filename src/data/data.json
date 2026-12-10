@@ -1,0 +1,64 @@
+[
+  {
+    "tipo": "hero",
+    "propiedades": {
+      "title": "Build content experiences faster",
+      "subtitle": "A headless CMS that lets your team publish anywhere, with the frontend stack you love.",
+      "ctaLabel": "Get started free",
+      "ctaUrl": "#pricing",
+      "imageUrl": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80"
+    }
+  },
+  {
+    "tipo": "features",
+    "propiedades": {
+      "title": "Everything you need to ship",
+      "items": [
+        { "icon": "⚡", "title": "Blazing fast API", "description": "Global CDN-backed REST and GraphQL endpoints with sub-50ms responses." },
+        { "icon": "🧩", "title": "Flexible blocks", "description": "Compose pages from reusable, typed content blocks defined by your team." },
+        { "icon": "🔒", "title": "Secure by default", "description": "Role-based access, audit logs and encrypted storage out of the box." }
+      ]
+    }
+  },
+  {
+    "tipo": "pricing",
+    "propiedades": {
+      "title": "Simple, transparent pricing",
+      "plans": [
+        {
+          "name": "Starter",
+          "price": 0,
+          "currency": "$",
+          "period": "month",
+          "features": ["1 project", "10k API calls", "Community support"],
+          "ctaLabel": "Start for free"
+        },
+        {
+          "name": "Pro",
+          "price": 29,
+          "currency": "$",
+          "period": "month",
+          "features": ["10 projects", "1M API calls", "Priority support", "Webhooks"],
+          "highlighted": true,
+          "ctaLabel": "Go Pro"
+        },
+        {
+          "name": "Enterprise",
+          "price": 99,
+          "currency": "$",
+          "period": "month",
+          "features": ["Unlimited projects", "Unlimited API calls", "SSO & SLA", "Dedicated manager"],
+          "ctaLabel": "Contact sales"
+        }
+      ]
+    }
+  },
+  {
+    "tipo": "slider",
+    "propiedades": {
+      "slides": [
+        { "image": "https://example.com/1.jpg", "caption": "Unknown block type" }
+      ]
+    }
+  }
+]
